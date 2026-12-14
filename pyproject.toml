@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77.0.3", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pare-psd"
+version = "0.2.0"
+description = "Label-free paired evaluation of neutron–gamma pulse shape discrimination"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{name = "Haoran Liu"}]
+license = "AGPL-3.0-only"
+license-files = ["LICENSE"]
+keywords = ["neutron", "gamma", "scintillation", "pulse-shape-discrimination"]
+
+[project.optional-dependencies]
+full = ["scipy>=1.9", "numpy>=1.22"]
+
+[project.urls]
+Repository = "https://github.com/HaoranLiu507/PARE-PSD"
+Documentation = "https://github.com/HaoranLiu507/PARE-PSD/blob/main/docs/guide.md"
+
+[project.scripts]
+pare = "pare_psd.cli:main"
+
+[tool.setuptools]
+packages = ["pare_psd"]
+
+[tool.setuptools.package-data]
+pare_psd = ["*.css"]

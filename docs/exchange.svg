@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 828 222" role="img" aria-labelledby="desc">
+  <title id="desc">Five of ten retained. Four shared pulses. B replaces p05 with p08, so PEF is 20% and REB spans minus one to plus one neutron.</title>
+  <rect width="828" height="222" rx="12" fill="#F2F7F8"/>
+  <g font-family="Arial,sans-serif" fill="#15303F" font-size="16">
+    <text x="24" y="29" font-size="18" font-weight="bold">Equal retention · 5 of 10 pulses</text>
+    <text x="24" y="91">A   Original</text>
+    <text x="24" y="138">B   Candidate</text>
+    <g fill="#4F6875" text-anchor="middle" font-size="14">
+    <text x="177" y="57">p01</text>
+    <text x="241" y="57">p02</text>
+    <text x="305" y="57">p03</text>
+    <text x="369" y="57">p04</text>
+    <text x="433" y="57">p05</text>
+    <text x="497" y="57">p06</text>
+    <text x="561" y="57">p07</text>
+    <text x="625" y="57">p08</text>
+    <text x="689" y="57">p09</text>
+    <text x="753" y="57">p10</text>
+    </g>
+    <circle cx="177" cy="85" r="13" fill="#087769"/>
+    <circle cx="241" cy="85" r="13" fill="#087769"/>
+    <circle cx="305" cy="85" r="13" fill="#087769"/>
+    <circle cx="369" cy="85" r="13" fill="#087769"/>
+    <circle cx="433" cy="85" r="13" fill="#B74725"/>
+    <circle cx="497" cy="85" r="13" fill="#DEE8EC"/>
+    <circle cx="561" cy="85" r="13" fill="#DEE8EC"/>
+    <circle cx="625" cy="85" r="13" fill="#DEE8EC"/>
+    <circle cx="689" cy="85" r="13" fill="#DEE8EC"/>
+    <circle cx="753" cy="85" r="13" fill="#DEE8EC"/>
+    <circle cx="177" cy="132" r="13" fill="#087769"/>
+    <circle cx="241" cy="132" r="13" fill="#087769"/>
+    <circle cx="305" cy="132" r="13" fill="#087769"/>
+    <circle cx="369" cy="132" r="13" fill="#087769"/>
+    <circle cx="433" cy="132" r="13" fill="#DEE8EC"/>
+    <circle cx="497" cy="132" r="13" fill="#DEE8EC"/>
+    <circle cx="561" cy="132" r="13" fill="#DEE8EC"/>
+    <circle cx="625" cy="132" r="13" fill="#B74725"/>
+    <circle cx="689" cy="132" r="13" fill="#DEE8EC"/>
+    <circle cx="753" cy="132" r="13" fill="#DEE8EC"/>
+    <path d="M430 85h6M622 132h6m-3 -3v6" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M24 161H804" stroke="#CFDFE5"/>
+    <text x="24" y="196" fill="#087769" font-weight="bold">4 shared</text>
+    <text x="173" y="196" fill="#B74725" font-weight="bold">1 exchanged</text>
+    <text x="381" y="196" font-weight="bold">PEF = 1 / 5 = 20%</text>
+    <text x="607" y="196" font-weight="bold">REB = [−1, +1]</text>
+  </g>
+</svg>

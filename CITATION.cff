@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the PARE-PSD version used in your analysis."
+title: "PARE-PSD: Paired Analysis of Retention and Exchange"
+version: 0.2.0
+type: software
+authors:
+  - family-names: Liu
+    given-names: Haoran
+license: AGPL-3.0-only
+repository-code: "https://github.com/HaoranLiu507/PARE-PSD"

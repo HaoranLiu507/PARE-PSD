@@ -1,0 +1,6 @@
+include LICENSE README.md CITATION.cff
+recursive-include docs *.md *.svg
+include examples/scores.csv examples/bands.csv examples/paper_counts.py examples/generate_controls.py
+recursive-include tests *.py
+
+include examples/replay_frozen_cuts.py examples/frozen_gates.csv
