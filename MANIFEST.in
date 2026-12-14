@@ -4,3 +4,4 @@ include examples/scores.csv examples/bands.csv examples/paper_counts.py examples
 recursive-include tests *.py
 
 include examples/replay_frozen_cuts.py examples/frozen_gates.csv
+include examples/sample_assignments.csv

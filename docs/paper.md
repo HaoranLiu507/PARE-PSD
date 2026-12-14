@@ -2,6 +2,21 @@
 
 *Beyond the Figure of Merit: PARE for Label-Free Evaluation of Neutron–Gamma Pulse Shape Discrimination* · Haoran Liu
 
+## Reconstruct the samples in Supplementary Sections II-A and II-B
+
+[Sample assignments](../examples/sample_assignments.csv) lists 16,802 PuBe pulses and 4,394 Texas A&M pulses. Use it with the original validation files to reproduce the sample selection. The CSV contains no waveforms. You can run the count examples below without downloading the original measurements.
+
+| Column | Meaning |
+|---|---|
+| `archive` | Source dataset, either PuBe or Texas A&M |
+| `validation_file` | Original file containing the pulse |
+| `data_row_1based` | Data row within that file, starting at 1 |
+| `quota_order_1based` | Position in the equal-retention sample, starting at 1. A blank excludes the pulse from this comparison. |
+| `frozen_role` | Gamma calibration (`C1`), gamma check (`C2`), mixed target (`T`) or `unused` for the fixed-threshold comparison |
+| `random_control` | Pseudorandom control score for PuBe, blank for Texas A&M |
+
+Match each pulse by file name and data row. For equal retention, sort the included rows within each archive by `quota_order_1based`. For fixed thresholds, select by `frozen_role` independently of the quota order. Texas A&M file names reveal the reference class. Keep that information out of the scores and use target labels only after computing both methods' decisions.
+
 ## Which discriminator would you keep?
 
 Run `python examples/paper_counts.py` with the full package installed. The example calculates the three choices in the PuBe decision table from paired counts. It then shows the measured reference counts for the same 5,675 pulses. The FOM values and revealed counts are summaries from the paper. The program uses neither of them to decide.

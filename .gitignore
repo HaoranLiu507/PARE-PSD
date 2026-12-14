@@ -20,6 +20,7 @@ pare-report*/
 !examples/scores.csv
 !examples/bands.csv
 !examples/frozen_gates.csv
+!examples/sample_assignments.csv
 *.h5
 *.npy
 *.mat
